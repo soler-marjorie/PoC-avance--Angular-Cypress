@@ -1,0 +1,36 @@
+<div class="page-background">
+  <div class="form-wrapper">
+    <h2 class="form-title">📩 Contactez-nous</h2>
+
+    <form [formGroup]="contactForm" (ngSubmit)="onSubmit()" novalidate>
+      <!-- Nom -->
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Nom</mat-label>
+        <input matInput formControlName="name" placeholder="Votre nom" />
+      </mat-form-field>
+
+      <!-- Email -->
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Email</mat-label>
+        <input matInput type="email" formControlName="email" placeholder="exemple@mail.com" />
+      </mat-form-field>
+
+      <!-- Sujet -->
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Sujet</mat-label>
+        <input matInput formControlName="subject" placeholder="Sujet du message" />
+      </mat-form-field>
+
+      <!-- Message -->
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Message</mat-label>
+        <textarea matInput rows="4" formControlName="message" placeholder="Votre message..."></textarea>
+      </mat-form-field>
+
+      <!-- Bouton -->
+      <button mat-raised-button class="submit-btn" type="submit">
+        Envoyer
+      </button>
+    </form>
+  </div>
+</div>

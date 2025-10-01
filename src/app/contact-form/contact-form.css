@@ -1,0 +1,68 @@
+html, body {
+  height: 100%;  /* important */
+  width: 100%;   /* important */
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+}
+
+/* Contexte de la page */
+.page-background {
+  position: fixed;   /* occupe tout l’écran */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 📝 Bloc formulaire */
+.form-wrapper {
+  width: 100%;
+  max-width: 420px;
+  padding: 2rem;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* 🔹 Titre */
+.form-title {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Champs */
+mat-form-field {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+/* 🔘 Bouton */
+.submit-btn {
+  width: 100%;
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  color: white !important;
+  font-weight: bold;
+  padding: 0.8rem;
+  border-radius: 6px;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 114, 255, 0.3);
+}
+
